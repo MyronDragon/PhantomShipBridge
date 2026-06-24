@@ -1,0 +1,18 @@
+{
+  "Name": "PhantomShipBridge",
+  "Author": "Original creator : Aurum, Revival for SyatiManager : Myron Dragon",
+  "Description": "The phantom ship bridge seen in Neo Mario Galaxy made by Aurum. \n - Obj_Arg0 : avoid the SE_SY_READ_RIDDLE_S to be played (1 = avoid) \n - SW_A : made the bridge fall 1 time. \n - SW_B : made the bride fall again",
+  "InstallDependencies": [ "Syati_ObjectFactories", "Syati_Init", "PTUtils" ],
+  "SupportedGames": [ "SB4" ],
+  "ModuleData": [
+    {
+      "ProductMapObj": [
+        {
+          "Name": "PhantomShipBridge",
+          "Function": "createExtActor<PhantomShipBridge>",
+          "Include": "PhantomShipBridge.h"
+        }
+      ]
+    }
+  ]
+}
